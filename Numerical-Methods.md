@@ -36,7 +36,7 @@ where $h$ is the desired step size. This method applies an adaptive step size wh
 ```math
 \begin{aligned}
 err & = \left| CT(1) * k_1 + CT(2) * k_2 + CT(3) * k_3 + CT(4) * k_4 + CT(5) * k_5 + CT(6) * k_6 \right| \\
-h_{i+1} & = 0.9 * h * \left(\frac{\epsilon}{err}\right) \\ 
+h_{i+1} & = 0.9 * h_i * \left(\frac{\epsilon}{err}\right) \\ 
 \end{aligned}
 ```
 
