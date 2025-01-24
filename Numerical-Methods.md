@@ -40,3 +40,10 @@ h_{i+1} & = 0.9 * h * \left(\frac{\epsilon}{err}\right) \\
 \end{aligned}
 ```
 
+# Interpolators
+
+To solve the desired differential equations at specific timestamps, while keeping a high execution speed we can interpolate between the adaptive step size points. To perform the interpolation, the following options are provided.
+
+## Cubic Spline Interpolation
+
+
